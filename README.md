@@ -4,13 +4,6 @@
   
 
 ### <div align="center">I'm Polat, backend developer 👨‍💻</div>  
-  
-
-- 🔭 I’m currently working on [Teknasyon Technology](https://teknasyon.com)  
-  
-
-- 🔭 I’m currently working on [Zotlo](https://zotlo.com)  
-  
 
 <br/>  
 
